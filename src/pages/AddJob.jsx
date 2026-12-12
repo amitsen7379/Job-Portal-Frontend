@@ -41,7 +41,7 @@ export default function AddJob() {
       setError("");
 
       const response = await axios.post(
-        "http://localhost:5000/api/jobs",
+        "https://job-portal-backend-fnl7.onrender.com/api/jobs",
         {
           ...form,
           skills: form.skills
