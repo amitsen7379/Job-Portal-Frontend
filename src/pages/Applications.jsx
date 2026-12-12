@@ -27,7 +27,7 @@ export default function Applications() {
       setError("");
 
       const response = await axios.get(
-        "http://localhost:5000/api/applications/recruiter",
+        "https://job-portal-backend-fnl7.onrender.com/api/applications/recruiter",
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -67,7 +67,7 @@ export default function Applications() {
       setError("");
 
       await axios.put(
-        `http://localhost:5000/api/applications/${applicationId}/status`,
+        `https://job-portal-backend-fnl7.onrender.com/api/applications/${applicationId}/status`,
         {
           status: status,
         },
