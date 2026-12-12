@@ -18,7 +18,7 @@ export default function Dashboard() {
     }
 
     axios
-      .get("http://localhost:5000/api/dashboard", {
+      .get("https://job-portal-backend-fnl7.onrender.com/api/dashboard", {
         headers: {
           Authorization: `Bearer ${token}`,
         },
