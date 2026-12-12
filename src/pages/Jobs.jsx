@@ -17,7 +17,7 @@ export default function Jobs() {
   const fetchJobs = async () => {
     try {
       const response = await axios.get(
-        "http://localhost:5000/api/jobs"
+        "https://job-portal-backend-fnl7.onrender.com/api/jobs"
       );
 
       setJobs(response.data.jobs);
