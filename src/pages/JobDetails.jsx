@@ -20,7 +20,7 @@ export default function JobDetails() {
   const fetchJob = async () => {
     try {
       const response = await axios.get(
-        `http://localhost:5000/api/jobs/${id}`
+        `https://job-portal-backend-fnl7.onrender.com/api/jobs/${id}`
       );
 
       setJob(response.data.job);
@@ -46,7 +46,7 @@ export default function JobDetails() {
       setError("");
 
       const response = await axios.post(
-        "http://localhost:5000/api/applications",
+        "https://job-portal-backend-fnl7.onrender.com/api/applications",
         {
           jobId: id,
           coverLetter,
