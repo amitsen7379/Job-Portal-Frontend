@@ -24,7 +24,7 @@ export default function MyJobs() {
 
     try {
       const response = await axios.get(
-        "http://localhost:5000/api/jobs"
+        "https://job-portal-backend-fnl7.onrender.com/api/jobs"
       );
 
       const user = JSON.parse(
@@ -61,7 +61,7 @@ export default function MyJobs() {
 
     try {
       await axios.delete(
-        `http://localhost:5000/api/jobs/${jobId}`,
+        `https://job-portal-backend-fnl7.onrender.com/api/jobs/${jobId}`,
         {
           headers: {
             Authorization: `Bearer ${token}`,
